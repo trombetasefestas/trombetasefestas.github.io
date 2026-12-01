@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Eu vou! · Trombetas e Festas 2026</title>
-<meta name="description" content="Coloque sua foto na moldura do Trombetas e Festas 2026 e compartilhe: eu vou!">
+<title>Eu fui! · Trombetas e Festas 2026</title>
+<meta name="description" content="Coloque sua foto na moldura do Trombetas e Festas 2026 e compartilhe: eu fui!">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Oswald:wght@500;600&family=Tinos:wght@400;700&display=swap" rel="stylesheet">
@@ -64,10 +64,10 @@
 </style>
 </head>
 <body>
-  <h1><b id="t_h1">EU VOU!</b> · <span id="t_tit">Trombetas e Festas 2026</span></h1>
-  <p class="sub" id="t_sub">Coloque sua foto na moldura e mostre a todos que você vai participar.</p>
+  <h1><b id="t_h1">EU FUI!</b> · <span id="t_tit">Trombetas e Festas 2026</span></h1>
+  <p class="sub" id="t_sub">Coloque sua foto na moldura e mostre a todos que você participou.</p>
 
-  <div class="formatos" id="modos"><button data-m="eu" class="ativo" id="m_eu">👤 EU VOU</button><button data-m="nos" id="m_nos">👨‍👩‍👧‍👦 NÓS VAMOS</button></div>
+  <div class="formatos" id="modos"><button data-m="eu" class="ativo" id="m_eu">👤 EU FUI</button><button data-m="nos" id="m_nos">👨‍👩‍👧‍👦 NÓS FOMOS</button></div>
   <div class="formatos" role="group" aria-label="Formato">
     <button data-f="1x1" class="ativo" id="t_feed">Feed (quadrado)</button>
     <button data-f="9x16">Stories / Status</button>
@@ -112,8 +112,8 @@ const MOLDURAS = {
 };
 // versões por idioma/país (os campos ficam editáveis); título 'pt' usa a arte oficial
 const VERSOES = {
-  'pt-br':   { band: 'BR', nome: 'Português · Brasil (28/11, 17h)', frase: 'EU VOU', titulo: 'pt', data: '28 DE NOVEMBRO · SÁBADO · 17H', igreja: 'EM UMA IGREJA CRISTÃ MARANATA' },
-  'pt-pt':   { band: 'PT', nome: 'Português · Portugal (28/11, 20h)', frase: 'EU VOU', titulo: 'pt', data: '28 DE NOVEMBRO · SÁBADO · 20H', igreja: 'EM UMA IGREJA CRISTÃ MARANATA' },
+  'pt-br':   { band: 'BR', nome: 'Português · Brasil (28/11, 17h)', frase: 'EU FUI', titulo: 'pt', data: '28 DE NOVEMBRO DE 2026', igreja: 'EM UMA IGREJA CRISTÃ MARANATA' },
+  'pt-pt':   { band: 'PT', nome: 'Português · Portugal (28/11, 20h)', frase: 'EU FUI', titulo: 'pt', data: '28 DE NOVEMBRO DE 2026', igreja: 'EM UMA IGREJA CRISTÃ MARANATA' },
   'fr-28':   { band: 'FR', nome: 'Français (28/11, 17h Brasília)', frase: "J'Y SERAI", titulo: ['TROMPETTES', 'et', 'FÊTES'], data: 'SAMEDI 28 NOVEMBRE · 17H00 (HEURE DE BRASÍLIA)', igreja: 'DANS UNE ÉGLISE CHRÉTIENNE MARANATHA' },
   'fr-10':   { band: 'FR', nome: 'Français (29/11, 10h)', frase: "J'Y SERAI", titulo: ['TROMPETTES', 'et', 'FÊTES'], data: 'DIMANCHE 29 NOVEMBRE · 10H', igreja: 'DANS UNE ÉGLISE CHRÉTIENNE MARANATHA' },
   'fr-1030': { band: 'FR', nome: 'Français (29/11, 10h30)', frase: "J'Y SERAI", titulo: ['TROMPETTES', 'et', 'FÊTES'], data: 'DIMANCHE 29 NOVEMBRE · 10H30', igreja: 'DANS UNE ÉGLISE CHRÉTIENNE MARANATHA' },
@@ -129,7 +129,7 @@ const VERSOES = {
   'es':      { band: '', nome: 'Español (29/11, 10:30 h)', frase: 'YO VOY', titulo: ['TROMPETAS', 'y', 'FIESTAS'], data: '29 DE NOVIEMBRE · 10:30 H', igreja: 'EN UNA IGLESIA CRISTIANA MARANATA' },
 };
 const UI = {
-  pt: { salvar: '👆 Toque e segure a imagem e escolha <b>“Salvar imagem”</b> (ou “Adicionar às Fotos”).', inapp: 'Não apareceu a opção? Abra este link no navegador (menu ⋯ → “Abrir no navegador”) e tente de novo.', l5: 'Bandeira', tit: 'Trombetas e Festas 2026', sub: 'Coloque sua foto na moldura e mostre a todos que você vai participar.', feed: 'Feed (quadrado)', dica: 'Escolha sua foto abaixo 👇', foto: '📷 Escolher minha foto', zoom: 'Zoom', mover: 'Arraste a foto para ajustar a posição.', sum: '🌎 Idioma, data e horário', l1: 'Idioma / país', l2: 'Frase', l3: 'Data e horário', l4: 'Igreja', baixar: '⬇️ Baixar imagem', comp: 'Compartilhar', d: 'Dica: use uma foto de rosto, bem iluminada. A imagem é montada no seu próprio celular, nenhuma foto é enviada para a internet.' },
+  pt: { salvar: '👆 Toque e segure a imagem e escolha <b>“Salvar imagem”</b> (ou “Adicionar às Fotos”).', inapp: 'Não apareceu a opção? Abra este link no navegador (menu ⋯ → “Abrir no navegador”) e tente de novo.', l5: 'Bandeira', tit: 'Trombetas e Festas 2026', sub: 'Coloque sua foto na moldura e mostre a todos que você participou.', feed: 'Feed (quadrado)', dica: 'Escolha sua foto abaixo 👇', foto: '📷 Escolher minha foto', zoom: 'Zoom', mover: 'Arraste a foto para ajustar a posição.', sum: '🌎 Idioma, data e horário', l1: 'Idioma / país', l2: 'Frase', l3: 'Data e horário', l4: 'Igreja', baixar: '⬇️ Baixar imagem', comp: 'Compartilhar', d: 'Dica: use uma foto de rosto, bem iluminada. A imagem é montada no seu próprio celular, nenhuma foto é enviada para a internet.' },
   fr: { salvar: '👆 Appuyez longuement sur l’image et choisissez <b>« Enregistrer l’image »</b>.', inapp: 'L’option n’apparaît pas ? Ouvrez ce lien dans le navigateur (menu ⋯ → « Ouvrir dans le navigateur ») et réessayez.', l5: 'Drapeau', tit: 'Trompettes et Fêtes 2026', sub: 'Mettez votre photo dans le cadre et montrez à tous que vous y serez.', feed: 'Fil (carré)', dica: 'Choisissez votre photo ci-dessous 👇', foto: '📷 Choisir ma photo', zoom: 'Zoom', mover: 'Faites glisser la photo pour ajuster la position.', sum: '🌎 Langue, date et heure', l1: 'Langue / pays', l2: 'Phrase', l3: 'Date et heure', l4: 'Église', baixar: '⬇️ Télécharger l’image', comp: 'Partager', d: 'Astuce : utilisez une photo de visage bien éclairée. L’image est créée sur votre téléphone, aucune photo n’est envoyée sur internet.' },
   nl: { salvar: '👆 Houd de afbeelding ingedrukt en kies <b>“Afbeelding bewaren”</b>.', inapp: 'Zie je de optie niet? Open deze link in de browser (menu ⋯ → “Openen in browser”) en probeer het opnieuw.', l5: 'Vlag', tit: 'Bazuinen en Feesten 2026', sub: 'Zet je foto in de lijst en laat iedereen zien dat je erbij bent.', feed: 'Feed (vierkant)', dica: 'Kies hieronder je foto 👇', foto: '📷 Kies mijn foto', zoom: 'Zoom', mover: 'Sleep de foto om de positie aan te passen.', sum: '🌎 Taal, datum en tijd', l1: 'Taal / land', l2: 'Zin', l3: 'Datum en tijd', l4: 'Kerk', baixar: '⬇️ Afbeelding downloaden', comp: 'Delen', d: 'Tip: gebruik een goed belichte foto van je gezicht. De afbeelding wordt op je eigen telefoon gemaakt; er wordt geen foto naar internet gestuurd.' },
   en: { salvar: '👆 Press and hold the image and choose <b>“Save image”</b> (or “Add to Photos”).', inapp: 'Don’t see the option? Open this link in your browser (menu ⋯ → “Open in browser”) and try again.', l5: 'Flag', tit: 'Trumpets and Feasts 2026', sub: 'Put your photo in the frame and show everyone you will be there.', feed: 'Feed (square)', dica: 'Choose your photo below 👇', foto: '📷 Choose my photo', zoom: 'Zoom', mover: 'Drag the photo to adjust its position.', sum: '🌎 Language, date and time', l1: 'Language / country', l2: 'Phrase', l3: 'Date and time', l4: 'Church', baixar: '⬇️ Download image', comp: 'Share', d: 'Tip: use a well-lit photo of your face. The image is made on your own phone; no photo is uploaded to the internet.' },
@@ -147,7 +147,7 @@ function interface_(k) {
 }
 const GOLD = '#f0cc78', CLARO = '#e1eef8';
 // avatar coletivo: "NÓS VAMOS" no idioma de cada versão
-const NOS = { pt: 'NÓS VAMOS', fr: 'NOUS Y SERONS', nl: 'WIJ ZIJN ERBIJ', en: "WE'LL BE THERE", de: 'WIR SIND DABEI', it: 'NOI CI SAREMO', es: 'NOSOTROS VAMOS', hu: 'OTT LESZÜNK', ru: 'МЫ ПРИДЁМ' };
+const NOS = { pt: 'NÓS FOMOS', fr: 'NOUS Y SERONS', nl: 'WIJ ZIJN ERBIJ', en: "WE'LL BE THERE", de: 'WIR SIND DABEI', it: 'NOI CI SAREMO', es: 'NOSOTROS VAMOS', hu: 'OTT LESZÜNK', ru: 'МЫ ПРИДЁМ' };
 let modo = new URLSearchParams(location.search).get('modo') === 'nos' ? 'nos' : 'eu';
 const fraseDe = k => (modo === 'nos' ? NOS[k.slice(0, 2)] : VERSOES[k].frase);
 const tituloFrase = f => f.replace(/^(.)(.*)$/, (m, a, b) => a + b.toLowerCase()) + '!';
@@ -209,21 +209,20 @@ const pedido = new URLSearchParams(location.search).get('lang');      // ex.: ?l
     hu: '💌 Hívj meg valakit: készíts meghívót a nevével és a gyülekezeted címével', ru: '💌 Пригласите кого-нибудь: создайте приглашение с его именем и адресом вашей церкви',
     es: '💌 Invita a alguien: crea una invitación con su nombre y la dirección de tu iglesia' };
   const k = (pedido || 'pt-br').toLowerCase(), base = k.split('-')[0], a = document.getElementById('linkConvite');
-  if (CONV[base]) { a.textContent = CONV[base]; a.href = 'convite/' + (k === 'pt-br' ? '' : '?lang=' + k); a.classList.remove('hidden'); }
+  if (CONV[base] && base !== 'pt') { a.textContent = CONV[base]; a.href = 'convite/' + (k === 'pt-br' ? '' : '?lang=' + k); a.classList.remove('hidden'); }
 }
 if (pedido && VERSOES[pedido]) document.getElementById('textos').open = true;
 // links com textos fixos: só a data/hora muda, escolhida numa lista (fuso no Brasil, país no espanhol)
 const FUSOS = {
-  'pt-br': ['🕔 Horário na sua região', [
-    ['28 DE NOVEMBRO · SÁBADO · 17H', 'Horário de Brasília · 17h'], ['28 DE NOVEMBRO · SÁBADO · 16H', 'AM, MT, MS, RO, RR · 16h'],
-    ['28 DE NOVEMBRO · SÁBADO · 15H', 'Acre · 15h'], ['28 DE NOVEMBRO · SÁBADO · 18H', 'Fernando de Noronha · 18h']]],
   'es': ['🕔 Horario en tu país', [
     ['29 DE NOVIEMBRE · 10:30 H', 'España · 29/11 · 10:30 h'], ['28 DE NOVIEMBRE · 17:00 H', 'Argentina, Paraguay, Uruguay · 28/11 · 17:00 h'], ['28 DE NOVIEMBRE · 19:00 H', 'Chile · 28/11 · 19:00 h'],
     ['28 DE NOVIEMBRE · 16:00 H', 'Venezuela · 28/11 · 16:00 h'], ['28 DE NOVIEMBRE · 15:00 H', 'Colombia · 28/11 · 15:00 h'],
     ['28 DE NOVIEMBRE · 7:30 PM', 'Rep. Dominicana · 28/11 · 7:30 p. m.'], ['28 DE NOVIEMBRE · 19:00 H', 'Bolivia · 28/11 · 19:00 h'],
     ['29 DE NOVIEMBRE · 19:00 H', 'Perú · 29/11 · 19:00 h'], ['28 DE NOVIEMBRE · 7:00 PM', 'Panamá · 28/11 · 7:00 p. m.']]],
 };
-const chaveFuso = !pedido ? 'pt-br' : (FUSOS[pedido] ? pedido : null);
+// pós-evento (01/12/2026): link principal virou EU FUI!, sem horário; painel de textos continua escondido
+if (!pedido) document.getElementById('textos').classList.add('hidden');
+const chaveFuso = pedido && FUSOS[pedido] ? pedido : null;
 if (chaveFuso) {
   const [rot, ops] = FUSOS[chaveFuso], sel = document.getElementById('fuso');
   document.getElementById('textos').classList.add('hidden'); document.getElementById('fusoBox').classList.remove('hidden');
@@ -390,12 +389,12 @@ compartilhar.onclick = () => arquivoFinal(f => {
 // contador de acessos (GoatCounter, sem cookies): uma visita por link de idioma + quem pôs foto / baixou / compartilhou
 (function () {
   const L = (new URLSearchParams(location.search).get('lang') || 'brasil').toLowerCase().replace(/[^a-z0-9-]/g, '');
-  const M = new URLSearchParams(location.search).get('modo') === 'nos' ? '-nos' : '';
-  window.goatcounter = { path: '/eu-vou/' + L + M, title: (M ? 'Nós vamos · ' : 'Eu vou · ') + L };
+  const M = (new URLSearchParams(location.search).get('modo') === 'nos' ? '-nos' : '') + ((L === 'brasil' || L.startsWith('pt')) ? '-fui' : '');
+  window.goatcounter = { path: '/eu-vou/' + L + M, title: (M.includes('nos') ? 'Nós vamos/fomos · ' : 'Eu vou/fui · ') + L };
   const feito = {};
   function ev(nome) {
     if (feito[nome]) return; feito[nome] = 1;     // conta uma vez por pessoa (por abertura da página)
-    const go = () => window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: nome + '/' + L + (modo === 'nos' ? '-nos' : ''), title: nome + ' · ' + L + (modo === 'nos' ? ' · nós vamos' : ''), event: true });
+    const go = () => window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: nome + '/' + L + M, title: nome + ' · ' + L + (modo === 'nos' ? ' · nós vamos' : ''), event: true });
     window.goatcounter && window.goatcounter.count ? go() : setTimeout(go, 1500);
   }
   document.getElementById('arquivo').addEventListener('change', () => ev('foto'));
